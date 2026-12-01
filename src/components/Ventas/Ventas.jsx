@@ -165,7 +165,7 @@ export default function Ventas() {
                   {detail.items.map((item, i) => (
                     <div key={i} className="detail-item">
                       <div>
-                        <span className="detail-item-name">{item.product?.name_products ?? `Producto #${item.product?.id_products}`}</span>
+                        <span className="detail-item-name">{item.product_name ?? `Producto #${item.product_id}`}</span>
                         <span className="detail-item-qty">× {item.quantity}</span>
                       </div>
                       <span className="detail-item-price">${Number(item.subtotal).toLocaleString()}</span>
